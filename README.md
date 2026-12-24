@@ -1,4 +1,4 @@
-### Hi, I'm RC 👋
+### Hi, I'm Rajiv 👋
 
 I build things for fun and for good. Sometimes I even manage both at once.
 
