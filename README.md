@@ -2,7 +2,11 @@
 
 I build things for fun and for good. Sometimes I even manage both at once.
 
-**🚲 [A tiny Singapore you can cycle through](https://github.com/rajivjc/ride-around-singapore)**<br>
+**🚲 [A tiny Singapore you can cycle through](https://singaride.com)**<br>
+**[Ride it now at singaride.com](https://singaride.com)** · [See the code](https://github.com/rajivjc/singaride)
+
+[<img src="https://raw.githubusercontent.com/rajivjc/singaride/main/public/photo/card.jpg" width="480" alt="A cyclist at Merlion Park at dusk, looking across Marina Bay at Marina Bay Sands">](https://singaride.com)
+
 It runs in the browser. Early on, some buildings floated in the sky. We also have a robot cyclist whose whole job is to find places to get stuck. Stop for a few seconds and a mynah lands on your handlebar.
 
 **🏃 [Kita](https://github.com/rajivjc/kita)**<br>
